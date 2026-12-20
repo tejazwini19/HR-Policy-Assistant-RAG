@@ -129,6 +129,10 @@ For example, if your main file is `app.py`:
 ```bash
 python app.py
 ```
+## Application Screenshot
+
+![HR Policy Assistant](screenshots/hr-assistant.png)
+
 
 ## 💡 Example Use Cases
 
