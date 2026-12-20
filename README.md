@@ -8,6 +8,27 @@ Understanding lengthy HR policy documents can be time-consuming. Employees often
 
 The HR Policy Assistant simplifies this process by allowing users to ask questions in natural language and receive answers based on the content of uploaded HR policy PDF documents.
 
+## System Architecture
+
+The following diagram illustrates the workflow of the HR Policy Assistant using Retrieval-Augmented Generation (RAG).
+
+```mermaid
+flowchart TD
+    A[HR Policy PDF] --> B[PDF Text Extraction]
+    B --> C[Text Chunking]
+    C --> D[Sentence Transformer Embeddings]
+    D --> E[FAISS Vector Database]
+
+    F[User Query] --> G[Query Embedding]
+    G --> H[Similarity Search]
+    E --> H
+    H --> I[Relevant Context Retrieval]
+    I --> J[Groq LLM]
+    J --> K[Generated Answer]
+    K --> L[Streamlit Interface]
+```
+
+
 ## 🎯 Problem Statement
 
 Traditional HR policy documents contain large amounts of information, making manual searching difficult and inefficient.
