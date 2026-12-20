@@ -131,7 +131,7 @@ python app.py
 ```
 ## Application Screenshot
 
-![HR Policy Assistant](screenshots/hr-assistant.png)
+![HR Policy Assistant](screenshot/hr-assistant.png)
 
 
 ## 💡 Example Use Cases
